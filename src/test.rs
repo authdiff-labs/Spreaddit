@@ -47,3 +47,16 @@ fn ignores_zero_and_empty_uri() {
     let unchanged_empty = client.vote(&empty, &10, &descr);
     assert_eq!(unchanged_empty.articles.len(), 0);
 }
+
+#[test]
+fn has_article_reports_presence() {
+    let env = Env::default();
+    let contract_id = env.register_contract(None, SpredditContract);
+    let client = SpredditContractClient::new(&env, &contract_id);
+
+    let uri = Bytes::from_slice(&env, "https://stellar.org".as_bytes());
+    let descr = Bytes::from_slice(&env, "Stellar".as_bytes());
+    assert!(!client.has_article(&uri));
+    client.vote(&uri, &1, &descr);
+    assert!(client.has_article(&uri));
+}
