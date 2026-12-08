@@ -21,3 +21,7 @@ yarn-error.log*
 /build
 /dist
 /coverage
+
+# Frontend
+spreddit-app/build/
+spreddit-app/.env
