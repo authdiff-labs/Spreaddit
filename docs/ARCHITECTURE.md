@@ -25,8 +25,11 @@ Spreaddit is a decentralized Reddit-style link board built on Stellar Soroban.
   - Updates score for existing articles
   - Removes article when score falls to `<= 0`
   - Emits `SUBMIT`, `UPVOTE`, or `DOWNVOTE` events
-- `refr_state() -> State`
-  - Returns persisted contract state
+- `refr_state() -> State` - Returns persisted contract state
+- `get_article(uri) -> Option<ArticleData>` - Returns a single article
+- `article_count() -> u32` - Returns total stored articles
+- `has_article(uri) -> bool` - Checks article presence
+- `version() -> u32` - Returns contract implementation version
 
 ## Frontend Flow
 
