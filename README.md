@@ -96,6 +96,7 @@ REACT_APP_NETWORK_PASSPHRASE=Test SDF Future Network ; October 2022
 ```bash
 cargo check
 cargo test
+make contract-fmt
 ```
 
 > Note: This repository currently pins legacy Soroban dependencies from the original prototype. Some environments may require dependency updates or compatible toolchains to build/test successfully.
@@ -116,6 +117,7 @@ cargo test
 # Contract
 cargo check
 cargo test
+make contract-fmt
 
 # Frontend
 cd spreddit-app
