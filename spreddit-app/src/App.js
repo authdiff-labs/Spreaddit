@@ -205,6 +205,7 @@ function App() {
     var [sorobanState, setSorobanState] = useState(null)
     var [loadError, setLoadError] = useState(null)
     var [isLoading, setIsLoading] = useState(true)
+    var [lastUpdatedAt, setLastUpdatedAt] = useState(null)
 
 
     var [sorobanPath, setSorobanPath] = 
