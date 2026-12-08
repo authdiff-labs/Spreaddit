@@ -43,5 +43,7 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/authdiff-labs/Spreaddit.git"
-  }
+  },
+  "homepage": ".",
+  "author": "Spreaddit contributors"
 }
