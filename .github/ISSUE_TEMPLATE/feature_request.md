@@ -1,13 +1,13 @@
 ---
 name: Feature request
-about: Suggest an improvement for Spreaddit
+about: Suggest an improvement
 labels: enhancement
 ---
 
 ## Problem
 
-## Proposed Solution
+## Proposed solution
 
-## Alternatives Considered
+## Alternatives considered
 
-## Additional Context
+## Additional context
