@@ -131,6 +131,7 @@ GitHub Actions workflow (`.github/workflows/ci.yml`) runs:
 
 ## Documentation
 
+- [Docs index](docs/README.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Contract API](docs/API.md)
 - [Development Guide](docs/DEVELOPMENT.md)
