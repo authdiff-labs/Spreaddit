@@ -27,3 +27,9 @@ Returns `true` when an article exists for the given URI.
 
 ## `version() -> u32`
 Returns the contract implementation version.
+
+## Notes
+
+- `vote` ignores empty URIs and zero amounts.
+- A new article is only created when `amount > 0`.
+- Scores are clamped by removal: when score becomes `<= 0`, the article is deleted.
