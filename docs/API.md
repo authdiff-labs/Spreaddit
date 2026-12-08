@@ -20,3 +20,7 @@ Returns one article if present.
 
 ## `article_count() -> u32`
 Returns number of stored articles.
+
+
+## `has_article(uri: Bytes) -> bool`
+Returns `true` when an article exists for the given URI.
