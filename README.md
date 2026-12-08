@@ -1,5 +1,10 @@
 # Spreaddit
 
+[![CI](https://github.com/authdiff-labs/Spreaddit/actions/workflows/ci.yml/badge.svg)](https://github.com/authdiff-labs/Spreaddit/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Soroban](https://img.shields.io/badge/Stellar-Soroban-7D00FF)](https://soroban.stellar.org/)
+[![React](https://img.shields.io/badge/Frontend-React-61DAFB?logo=react&logoColor=black)](spreddit-app/)
+
 A decentralized, Reddit-style link board built with **Stellar Soroban** smart contracts and a **React** frontend.
 
 Spreaddit lets users submit links, add short descriptions, and vote links up or down. Contract state is stored on Soroban, while the frontend provides a lightweight interface for reading and updating that state through Soroban RPC.
