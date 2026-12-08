@@ -163,6 +163,12 @@ GitHub Actions workflow (`.github/workflows/ci.yml`) runs:
 - [ ] Improve test coverage and add end-to-end UI tests
 - [ ] Add deployment scripts and environment-specific config
 
+## Security Notes
+
+- Do not paste mainnet secret keys into the demo UI.
+- Use Futurenet/test credentials for development only.
+- Review [SECURITY.md](SECURITY.md) before reporting vulnerabilities.
+
 ## Security
 
 Please do not report vulnerabilities in public issues. See [SECURITY.md](SECURITY.md).
