@@ -16,6 +16,7 @@ Thanks for your interest in contributing to Spreaddit.
 ```bash
 cargo check
 cargo test
+# or: make contract-test
 ```
 
 ### Frontend (React)
