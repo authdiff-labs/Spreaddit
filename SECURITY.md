@@ -1,6 +1,8 @@
 # Security Policy
 
-## Reporting a Vulnerability
+## Reporting
+
+Include reproduction steps, affected component (contract/frontend), and impact where possible. a Vulnerability
 
 If you discover a security issue, please do not open a public issue.
 
