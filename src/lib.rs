@@ -29,6 +29,7 @@ const SUBMIT: Symbol = symbol!("SUBMIT");
 const UPVOTE: Symbol = symbol!("UPVOTE");
 const DOWNVOTE: Symbol = symbol!("DOWNVOTE");
 const STATE: Symbol = symbol!("STATE");
+const VERSION: u32 = 1;
 
 
 fn get_ledger_timestamp(e: &Env) -> u64 {
