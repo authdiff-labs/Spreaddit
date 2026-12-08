@@ -111,6 +111,10 @@ impl SpredditContract {
         Self::refr_state(env).articles.contains_key(uri)
     }
 
+    pub fn version(_env: Env) -> u32 {
+        VERSION
+    }
+
     // Return the current voting state.
     pub fn refr_state(env: Env) -> State {
         env.storage()
