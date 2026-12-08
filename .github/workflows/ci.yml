@@ -13,6 +13,8 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - name: Cargo check
         run: cargo check
+      - name: Cargo test
+        run: cargo test
 
   app-check:
     runs-on: ubuntu-latest
