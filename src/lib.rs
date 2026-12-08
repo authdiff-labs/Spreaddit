@@ -49,7 +49,7 @@ impl SpredditContract {
     pub fn vote(env: Env, uri: Bytes, amount: i32, descr: Bytes) -> State {
         let mut state = Self::refr_state(env.clone());
 
-        if amount == 0 || uri.len() == 0 {
+        if !is_valid_submission(&uri, amount) {
             return state;
         }
 
