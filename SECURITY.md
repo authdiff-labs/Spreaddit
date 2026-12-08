@@ -1,5 +1,9 @@
 # Security Policy
 
+## Supported Versions
+
+The `main` branch is the actively maintained branch.
+
 ## Reporting
 
 Include reproduction steps, affected component (contract/frontend), and impact where possible. a Vulnerability
