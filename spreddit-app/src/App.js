@@ -724,6 +724,32 @@ function App() {
                     </Overlay> : null}
 
 
+                    <Section style={{width: '100%', maxWidth: '560px'}}>
+                        <div style={{display:'flex', justifyContent:'space-between', gap:'10px', flexWrap:'wrap'}} className="spreddit-muted">
+                            <span>{displayedArticles.length} shown / {(sorobanState?.articles || []).length} total</span>
+                            <span>Last updated: {lastUpdatedAt ? lastUpdatedAt.toLocaleTimeString() : 'never'}</span>
+                        </div>
+                        <div style={{marginTop:'10px', display:'flex', gap:'8px', flexWrap:'wrap'}}>
+                            <button className="button" style={{marginBottom:0}} onClick={() => { setIsLoading(true); loadSpredditSorobanState(); }}>Refresh feed</button>
+                        </div>
+                    </Section>
+
+                    {loadError ? (
+                        <Section style={{width: '100%', maxWidth: '560px', borderColor: '#f2c8c8'}}>
+                            <p style={{margin: 0}} className="spreddit-error">Could not load feed: {loadError}</p>
+                        </Section>
+                    ) : null}
+                    {isLoading && !sorobanState ? (
+                        <Section style={{width: '100%', maxWidth: '560px'}}>
+                            <p style={{margin: 0}} className="spreddit-muted">Loading feed from Soroban...</p>
+                        </Section>
+                    ) : null}
+                    {!isLoading && displayedArticles.length === 0 ? (
+                        <Section style={{width: '100%', maxWidth: '560px'}}>
+                            <p style={{margin: 0}} className="spreddit-muted">{searchQuery ? 'No links match your search.' : 'No links yet. Be the first to post one.'}</p>
+                        </Section>
+                    ) : null}
+
                     <Section style={{textAlign: 'center'}}>
                         <div style={{borderTop: '1px solid #cccccc', borderBottom: '1px solid #cccccc'}}>
                             <div>
