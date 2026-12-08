@@ -41,6 +41,7 @@ fn is_valid_submission(uri: &Bytes, amount: i32) -> bool {
 }
 
 
+/// Spreaddit Soroban contract: stores link metadata and vote scores.
 pub struct SpredditContract;
 
 #[contractimpl]
