@@ -116,7 +116,7 @@ impl SpredditContract {
         VERSION
     }
 
-    // Return the current voting state.
+    /// Returns the full current voting state.
     pub fn refr_state(env: Env) -> State {
         env.storage()
             .get(STATE)
