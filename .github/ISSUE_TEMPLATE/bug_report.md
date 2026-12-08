@@ -5,18 +5,15 @@ labels: bug
 ---
 
 ## Description
-A clear description of the bug.
 
-## Steps to Reproduce
-1. 
-2. 
-3. 
+## Steps to reproduce
 
-## Expected Behavior
+## Expected behavior
 
-## Actual Behavior
+## Actual behavior
 
 ## Environment
 - OS:
-- Browser/Node version:
-- Rust/Cargo version:
+- Node:
+- Rust:
+- Browser:
