@@ -1,4 +1,4 @@
-.PHONY: contract-check contract-test app-install app-start app-build
+.PHONY: contract-check contract-test contract-fmt app-install app-start app-build app-test
 
 contract-check:
 	cargo check
@@ -14,3 +14,10 @@ app-start:
 
 app-build:
 	cd spreddit-app && npm run build
+
+
+contract-fmt:
+	cargo fmt
+
+app-test:
+	cd spreddit-app && CI=true npm test -- --watch=false
