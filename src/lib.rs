@@ -35,6 +35,10 @@ fn get_ledger_timestamp(e: &Env) -> u64 {
     e.ledger().timestamp()
 }
 
+fn is_valid_submission(uri: &Bytes, amount: i32) -> bool {
+    amount != 0 && uri.len() > 0
+}
+
 
 pub struct SpredditContract;
 
