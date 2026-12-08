@@ -1,13 +1,11 @@
 ## Summary
-- 
 
 ## Changes
 - 
 
 ## Testing
-- [ ] `cargo check`
 - [ ] `cargo test`
+- [ ] `cd spreddit-app && CI=true npm test -- --watch=false`
 - [ ] `cd spreddit-app && npm run build`
 
 ## Notes
-- 
