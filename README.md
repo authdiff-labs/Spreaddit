@@ -15,7 +15,8 @@ Spreaddit lets users submit links, add short descriptions, and vote links up or 
 - **Upvote/downvote flow**: Vote on existing links or seed new submissions with an initial score.
 - **Search and sorting**: Filter links by keyword and sort by top, newest, or oldest.
 - **Configurable RPC**: Point the UI at a custom Soroban RPC endpoint.
-- **Feed status visibility**: Result counts, timestamps, and load-error feedback in the UI.
+- **Feed status visibility**: Result counts, timestamps, loading/empty states, and load-error feedback in the UI.
+- **Manual refresh**: Refresh feed data on demand without reloading the page.
 - **Contract helpers**: Query a single article or total article count from the contract.
 
 ## Project Structure
