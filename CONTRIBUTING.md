@@ -27,6 +27,14 @@ npm install
 npm start
 ```
 
+## Checks
+
+```bash
+cargo test
+cd spreddit-app && CI=true npm test -- --watch=false
+cd spreddit-app && npm run build
+```
+
 ## Pull Request Guidelines
 
 - Keep PRs focused and descriptive.
