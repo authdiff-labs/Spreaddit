@@ -109,6 +109,16 @@ make contract-fmt
 4. Vote on links from the feed.
 5. Use search/sort controls to navigate content.
 
+## Quick Commands
+
+```bash
+make contract-check
+make contract-test
+make app-install
+make app-start
+make app-test
+```
+
 ## Development
 
 ### Useful commands
