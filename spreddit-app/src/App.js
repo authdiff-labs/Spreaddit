@@ -477,6 +477,7 @@ function App() {
                         <p style={{marginBottom: '10px'}}>
                             A decentralized link board powered by Stellar Soroban smart contracts.
                         </p>
+                        <p className="spreddit-muted" style={{fontSize:'12px', wordBreak:'break-all', marginBottom:0}}>Contract: {DEFAULT_CONTRACT_ID}</p>
                     </Section>
         
 
