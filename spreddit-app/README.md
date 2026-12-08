@@ -2,6 +2,8 @@
 
 React frontend for the Spreaddit Soroban dApp.
 
+This app reads Spreaddit contract state from Soroban RPC and submits vote transactions for creating/upvoting/downvoting links.
+
 ## Scripts
 
 ```bash
