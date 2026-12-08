@@ -1,6 +1,7 @@
 import logo from './logo.png';
 import loading from './loading.svg';
 import './App.css';
+import { shortAddress } from './utils/format';
 
 //Icons
 import {FaRegThumbsDown, FaRegThumbsUp, FaCommentDots } from "react-icons/fa"
