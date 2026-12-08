@@ -30,5 +30,7 @@ jobs:
           cache-dependency-path: spreddit-app/package-lock.json
       - name: Install dependencies
         run: npm ci
+      - name: Test
+        run: CI=true npm test -- --watch=false
       - name: Build
         run: npm run build --if-present
