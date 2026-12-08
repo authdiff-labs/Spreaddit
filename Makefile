@@ -1,4 +1,7 @@
-.PHONY: contract-check contract-test contract-fmt app-install app-start app-build app-test
+help:
+	@echo "Targets: contract-check contract-test contract-fmt app-install app-start app-build app-test"
+
+.PHONY: help contract-check contract-test contract-fmt app-install app-start app-build app-test
 
 contract-check:
 	cargo check
