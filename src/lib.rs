@@ -106,6 +106,10 @@ impl SpredditContract {
         Self::refr_state(env).articles.len()
     }
 
+    pub fn has_article(env: Env, uri: Bytes) -> bool {
+        Self::refr_state(env).articles.contains_key(uri)
+    }
+
     // Return the current voting state.
     pub fn refr_state(env: Env) -> State {
         env.storage()
