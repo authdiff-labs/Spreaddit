@@ -24,3 +24,6 @@ Returns number of stored articles.
 
 ## `has_article(uri: Bytes) -> bool`
 Returns `true` when an article exists for the given URI.
+
+## `version() -> u32`
+Returns the contract implementation version.
