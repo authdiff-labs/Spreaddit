@@ -87,6 +87,8 @@ REACT_APP_NETWORK_PASSPHRASE=Test SDF Future Network ; October 2022
 - `refr_state() -> State` – returns current contract state
 - `get_article(uri: Bytes) -> Option<ArticleData>` – returns a single article
 - `article_count() -> u32` – returns number of tracked articles
+- `has_article(uri: Bytes) -> bool` – checks whether an article exists
+- `version() -> u32` – returns contract implementation version
 
 ### Local contract checks
 
