@@ -60,3 +60,11 @@ fn has_article_reports_presence() {
     client.vote(&uri, &1, &descr);
     assert!(client.has_article(&uri));
 }
+
+#[test]
+fn returns_version() {
+    let env = Env::default();
+    let contract_id = env.register_contract(None, SpredditContract);
+    let client = SpredditContractClient::new(&env, &contract_id);
+    assert_eq!(client.version(), 1);
+}
