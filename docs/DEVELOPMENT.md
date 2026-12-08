@@ -6,10 +6,12 @@
 - Install Rust stable toolchain.
 - Run `cargo check` from repo root.
 - Run `cargo test` for contract unit tests.
+- Run `make contract-test` for the same check via Makefile.
 
 ### Frontend
 - Install Node.js 20+.
 - From `spreddit-app/`, run `npm install` and `npm start`.
+- Run `CI=true npm test -- --watch=false` for frontend tests.
 
 ## Environment Variables
 
